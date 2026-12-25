@@ -10,7 +10,6 @@
     ../../modules/k3s.nix
     ../../modules/memory-protection.nix
     ../../modules/nfs-truenas.nix
-    ../../modules/readymedia.nix
     ../../modules/frigate-storage.nix
     ../../modules/k3s-repo.nix
     ../../modules/cifs-mac.nix

@@ -26,11 +26,6 @@ in
   # headless — la session interactive (~/.claude/.credentials.json) expire.
   "claude-oauth-token.age".publicKeys = systems;
 
-  # Synchro Initiative → TickTick (jarvis-ticktick-sync) : clé API Initiative dédiée
-  # (Réglages → Sécurité, espace Victor seul) et jeton OAuth TickTick (JSON, 180 j).
-  "initiative-sync-token.age".publicKeys = systems;
-  "ticktick-token.age".publicKeys = systems;
-
   # Hash du mot de passe sudo d'amadeus (users.users.amadeus.hashedPasswordFile).
   "amadeus-password.age".publicKeys = systems;
 }
